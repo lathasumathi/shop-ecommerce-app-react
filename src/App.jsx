@@ -12,7 +12,7 @@ import { Checkout } from "./components/Checkout";
 import { CartProvider } from "./context/CartContext";
 import { WishlistProvider } from "./context/WishlistContext";
 
-import "./App.css";
+import "./app.css";
 
 function App() {
   const [categories, setCategories] = useState([]);

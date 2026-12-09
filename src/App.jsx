@@ -42,7 +42,7 @@ function App() {
   return (
     <CartProvider>
       <WishlistProvider>
-        <BrowserRouter basename="/shop-ecommerce-app">
+        <BrowserRouter basename="/shop-ecommerce-app-react">
           <Navbar categories={categories} />
 
           <main>
